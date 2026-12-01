@@ -1,0 +1,130 @@
+[
+  {
+    "id": "N01",
+    "budget": 600,
+    "expected": "3/10",
+    "observed": "3/10",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N02",
+    "budget": 600,
+    "expected": "3/10",
+    "observed": "3/10",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N03",
+    "budget": 600,
+    "expected": "5/24",
+    "observed": "5/24",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N04",
+    "budget": 600,
+    "expected": "4/45",
+    "observed": "4/45",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N05",
+    "budget": 600,
+    "expected": "2/35",
+    "observed": "2/35",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N06",
+    "budget": 600,
+    "expected": "no steady state",
+    "observed": "no steady state",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N07",
+    "budget": 600,
+    "expected": "no steady state",
+    "observed": "no steady state",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N08",
+    "budget": 600,
+    "expected": "1/12",
+    "observed": "1/12",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N01",
+    "budget": 1200,
+    "expected": "3/10",
+    "observed": "3/10",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N02",
+    "budget": 1200,
+    "expected": "3/10",
+    "observed": "3/10",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N03",
+    "budget": 1200,
+    "expected": "5/24",
+    "observed": "5/24",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N04",
+    "budget": 1200,
+    "expected": "4/45",
+    "observed": "4/45",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N05",
+    "budget": 1200,
+    "expected": "2/35",
+    "observed": "2/35",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N06",
+    "budget": 1200,
+    "expected": "no steady state",
+    "observed": "no steady state",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N07",
+    "budget": 1200,
+    "expected": "no steady state",
+    "observed": "no steady state",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  },
+  {
+    "id": "N08",
+    "budget": 1200,
+    "expected": "1/12",
+    "observed": "1/12",
+    "passed": true,
+    "scope": "Deterministic output contract only; no semantic grading of generated responses."
+  }
+]

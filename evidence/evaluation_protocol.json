@@ -1,0 +1,277 @@
+{
+  "frozen_utc": "2026-12-01T06:49:43Z",
+  "items": [
+    {
+      "id": "K01",
+      "question": "线性规划是什么",
+      "relevant_card": "lp-model",
+      "type": "concept"
+    },
+    {
+      "id": "K02",
+      "question": "何谓LP",
+      "relevant_card": "lp-model",
+      "type": "concept"
+    },
+    {
+      "id": "K03",
+      "question": "请讲讲线性模型的变量",
+      "relevant_card": "lp-model",
+      "type": "concept"
+    },
+    {
+      "id": "K04",
+      "question": "约束条件意味着什么",
+      "relevant_card": "lp-model",
+      "type": "concept"
+    },
+    {
+      "id": "K05",
+      "question": "可行解和最优解有啥区别",
+      "relevant_card": "lp-feasible",
+      "type": "concept"
+    },
+    {
+      "id": "K06",
+      "question": "满足约束就是最优吗",
+      "relevant_card": "lp-feasible",
+      "type": "concept"
+    },
+    {
+      "id": "K07",
+      "question": "不可行与无界是否相同",
+      "relevant_card": "lp-unbounded",
+      "type": "concept"
+    },
+    {
+      "id": "K08",
+      "question": "影子价是啥意思",
+      "relevant_card": "lp-simplex",
+      "type": "concept"
+    },
+    {
+      "id": "K09",
+      "question": "解释弱对偶",
+      "relevant_card": "lp-dual",
+      "type": "concept"
+    },
+    {
+      "id": "K10",
+      "question": "强对偶有什么条件",
+      "relevant_card": "lp-dual",
+      "type": "concept"
+    },
+    {
+      "id": "K11",
+      "question": "整数变量和连续变量有什么区别",
+      "relevant_card": "ip-domain",
+      "type": "concept"
+    },
+    {
+      "id": "K12",
+      "question": "零一变量的用途",
+      "relevant_card": "ip-binary",
+      "type": "concept"
+    },
+    {
+      "id": "K13",
+      "question": "凸二次函数怎么找最小值",
+      "relevant_card": "nlp-quadratic",
+      "type": "concept"
+    },
+    {
+      "id": "K14",
+      "question": "如何理解KKT条件",
+      "relevant_card": "nlp-kkt",
+      "type": "concept"
+    },
+    {
+      "id": "K15",
+      "question": "梯度是什么意思",
+      "relevant_card": "nlp-gradient",
+      "type": "concept"
+    },
+    {
+      "id": "K16",
+      "question": "动态规划的状态是什么",
+      "relevant_card": "dp-state",
+      "type": "concept"
+    },
+    {
+      "id": "K17",
+      "question": "背包为何倒序更新容量",
+      "relevant_card": "dp-bag",
+      "type": "concept"
+    },
+    {
+      "id": "K18",
+      "question": "资源分配的阶段是什么",
+      "relevant_card": "dp-resource",
+      "type": "concept"
+    },
+    {
+      "id": "K19",
+      "question": "最短路如何求解",
+      "relevant_card": "net-short",
+      "type": "concept"
+    },
+    {
+      "id": "K20",
+      "question": "Dijkstra为何不接受负边",
+      "relevant_card": "net-short",
+      "type": "concept"
+    },
+    {
+      "id": "K21",
+      "question": "最短路线算法的复杂度",
+      "relevant_card": "net-complexity",
+      "type": "concept"
+    },
+    {
+      "id": "K22",
+      "question": "最大流是什么",
+      "relevant_card": "net-flow",
+      "type": "concept"
+    },
+    {
+      "id": "K23",
+      "question": "最小费用最大流是什么",
+      "relevant_card": "net-mincost",
+      "type": "concept"
+    },
+    {
+      "id": "K24",
+      "question": "最小生成树是什么",
+      "relevant_card": "net-mst",
+      "type": "concept"
+    },
+    {
+      "id": "K25",
+      "question": "等待时间和系统时间区别",
+      "relevant_card": "queue-time",
+      "type": "concept"
+    },
+    {
+      "id": "K26",
+      "question": "m/m/1的稳定条件",
+      "relevant_card": "queue-stability",
+      "type": "concept"
+    },
+    {
+      "id": "K27",
+      "question": "Little定律是什么",
+      "relevant_card": "queue-little",
+      "type": "concept"
+    },
+    {
+      "id": "K28",
+      "question": "什么是多服务台排队",
+      "relevant_card": "queue-mmc",
+      "type": "concept"
+    },
+    {
+      "id": "K29",
+      "question": "经济订货批量是什么",
+      "relevant_card": "inv-eoq",
+      "type": "concept"
+    },
+    {
+      "id": "K30",
+      "question": "何时重新订货",
+      "relevant_card": "inv-rop",
+      "type": "concept"
+    },
+    {
+      "id": "K31",
+      "question": "安全库存的作用",
+      "relevant_card": "inv-safety",
+      "type": "concept"
+    },
+    {
+      "id": "K32",
+      "question": "库存位置是什么意思",
+      "relevant_card": "inv-rop",
+      "type": "concept"
+    },
+    {
+      "id": "N01",
+      "question": "M/M/1到达率3人/分钟，服务率5人/分钟，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 3,
+      "service": 5,
+      "unit": "分钟"
+    },
+    {
+      "id": "N02",
+      "question": "M/M/1到达率3人/小时，服务率5人/小时，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 3,
+      "service": 5,
+      "unit": "小时"
+    },
+    {
+      "id": "N03",
+      "question": "M/M/1到达率5人/小时，服务率8人/小时，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 5,
+      "service": 8,
+      "unit": "小时"
+    },
+    {
+      "id": "N04",
+      "question": "M/M/1到达率4人/分钟，服务率9人/分钟，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 4,
+      "service": 9,
+      "unit": "分钟"
+    },
+    {
+      "id": "N05",
+      "question": "M/M/1到达率2人/秒，服务率7人/秒，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 2,
+      "service": 7,
+      "unit": "秒"
+    },
+    {
+      "id": "N06",
+      "question": "M/M/1到达率6人/小时，服务率6人/小时，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 6,
+      "service": 6,
+      "unit": "小时"
+    },
+    {
+      "id": "N07",
+      "question": "M/M/1到达率7人/小时，服务率6人/小时，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 7,
+      "service": 6,
+      "unit": "小时"
+    },
+    {
+      "id": "N08",
+      "question": "M/M/1到达率1人/天，服务率4人/天，求平均排队等待时间Wq",
+      "type": "numeric",
+      "arrival": 1,
+      "service": 4,
+      "unit": "天"
+    }
+  ],
+  "budgets": [
+    600,
+    1200
+  ],
+  "seeds": [
+    11
+  ],
+  "conditions": [
+    "direct",
+    "rag_only",
+    "full"
+  ],
+  "temperature": 0,
+  "design": "Same generator and prompt; retrieved context and deterministic route differ. Cases are authored technical examples, not independent learner data. No human scores.",
+  "system_prompt": "你是运筹学助教。直接回答问题，说明模型条件和单位；资料不足时明确说明，不要虚构出处。",
+  "amendment": "One deterministic seed, two matched token budgets. Temperature-zero seeds are not independent replicates. Amendment made during collection; all prior rows retained and reused, not selected by outcome."
+}

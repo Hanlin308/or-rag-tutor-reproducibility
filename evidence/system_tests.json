@@ -1,0 +1,190 @@
+[
+  {
+    "name": "metric_秒",
+    "passed": true
+  },
+  {
+    "name": "seconds_秒",
+    "passed": true
+  },
+  {
+    "name": "wrong_秒",
+    "passed": true
+  },
+  {
+    "name": "metric_分钟",
+    "passed": true
+  },
+  {
+    "name": "seconds_分钟",
+    "passed": true
+  },
+  {
+    "name": "wrong_分钟",
+    "passed": true
+  },
+  {
+    "name": "metric_小时",
+    "passed": true
+  },
+  {
+    "name": "seconds_小时",
+    "passed": true
+  },
+  {
+    "name": "wrong_小时",
+    "passed": true
+  },
+  {
+    "name": "metric_天",
+    "passed": true
+  },
+  {
+    "name": "seconds_天",
+    "passed": true
+  },
+  {
+    "name": "wrong_天",
+    "passed": true
+  },
+  {
+    "name": "missing_model",
+    "passed": true
+  },
+  {
+    "name": "non_mm1",
+    "passed": true
+  },
+  {
+    "name": "unstable",
+    "passed": true
+  },
+  {
+    "name": "mixed_units",
+    "passed": true
+  },
+  {
+    "name": "zero_denominator",
+    "passed": true
+  },
+  {
+    "name": "queue_time_synonym",
+    "passed": true
+  },
+  {
+    "name": "missing_answer_unit",
+    "passed": true
+  },
+  {
+    "name": "explicit_rounding",
+    "passed": true
+  },
+  {
+    "name": "utilization_percent",
+    "passed": true
+  },
+  {
+    "name": "unsupported_count_target",
+    "passed": true
+  },
+  {
+    "name": "lp_objective_1_1",
+    "passed": true
+  },
+  {
+    "name": "lp_objective_4_1",
+    "passed": true
+  },
+  {
+    "name": "lp_objective_1_3",
+    "passed": true
+  },
+  {
+    "name": "lp_objective_-1_-2",
+    "passed": true
+  },
+  {
+    "name": "lp_objective_2_5",
+    "passed": true
+  },
+  {
+    "name": "structured_dp",
+    "passed": true
+  },
+  {
+    "name": "structured_network",
+    "passed": true
+  },
+  {
+    "name": "structured_nlp",
+    "passed": true
+  },
+  {
+    "name": "structured_inventory",
+    "passed": true
+  },
+  {
+    "name": "retrieval_lp-model",
+    "passed": true
+  },
+  {
+    "name": "retrieval_lp-simplex",
+    "passed": true
+  },
+  {
+    "name": "retrieval_net-complexity",
+    "passed": true
+  },
+  {
+    "name": "out_of_domain_gate",
+    "passed": true
+  },
+  {
+    "name": "hint_mode",
+    "passed": true
+  },
+  {
+    "name": "variant_route",
+    "passed": true
+  },
+  {
+    "name": "health_http",
+    "passed": true
+  },
+  {
+    "name": "empty_input_http",
+    "passed": true
+  },
+  {
+    "name": "structured_http",
+    "passed": true
+  },
+  {
+    "name": "missing_original_http",
+    "passed": true
+  },
+  {
+    "name": "empty_history_next_http",
+    "passed": true
+  },
+  {
+    "name": "numeric_http",
+    "passed": true
+  },
+  {
+    "name": "followup_http",
+    "passed": true
+  },
+  {
+    "name": "answer_cue_答案是18秒",
+    "passed": true
+  },
+  {
+    "name": "answer_cue_我填的是18秒",
+    "passed": true
+  },
+  {
+    "name": "answer_cue_得到的是18秒",
+    "passed": true
+  }
+]

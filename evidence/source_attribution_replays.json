@@ -1,0 +1,224 @@
+[
+  {
+    "id": "K07",
+    "question": "不可行与无界是否相同",
+    "condition": "rag_only",
+    "budget": 600,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "不可行与无界在线性规划中是两个不同的概念。\n\n- **不可行**：表示在给定的约束条件下，没有任何可行解能够同时满足所有的约束条件。换句话说，可行域为空。\n\n- **无界**：表示虽然存在可行解，但是目标函数可以在可行域内无限地改善（对于最大化问题）或恶化（对于最小化问题）。换句话说，目标函数值可以无限大（最大化问题）或无限小（最小化问题）。\n\n根据课程资料【资料lp-unbounded】，无界与不可行的具体区别如下：\n\n- **不可行**：没有任何点同时满足全部约束。\n- **无界**：存在可行点，并且目标可沿改善方向无限改进。\n\n例如，最小化 \\(x\\) 且 \\(x \\geq 0\\) 时，最优值为 0，这说明目标函数无界（可以取任意小的值），但可行域是无界的（\\(x\\) 可以取任意大的正值），而不是不可行（存在可行解）。\n\n因此，不可行与无界是不同的概念。",
+    "producer": "llm",
+    "cards": [
+      "lp-unbounded"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 231,
+      "prompt_tokens": 124,
+      "total_tokens": 355,
+      "prompt_tokens_details": {
+        "cached_tokens": 115
+      }
+    },
+    "max_tokens": 600,
+    "temperature": 0,
+    "seconds": 4.704
+  },
+  {
+    "id": "K07",
+    "question": "不可行与无界是否相同",
+    "condition": "rag_only",
+    "budget": 1200,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "不可行与无界在线性规划中是不同的概念。\n\n- **不可行**：指的是在给定的约束条件下，没有任何可行解能够同时满足所有的约束条件。换句话说，可行域为空。\n\n- **无界**：指的是目标函数可以在可行域内无限地改善（对于最大化问题）或恶化（对于最小化问题）。即使可行域本身是有限的，只要目标函数可以无限地改善或恶化，就称为无界。\n\n根据课程资料【资料lp-unbounded】，无界与不可行的具体区别如下：\n\n- **不可行**：没有任何点同时满足全部约束。\n- **无界**：存在可行点，并且目标可沿改善方向无限改进。\n\n例如，最小化 \\(x\\) 且 \\(x \\geq 0\\) 时，最优值为 0，这说明目标无界，但可行域是无界的（因为 \\(x\\) 可以取任意大的正值）。",
+    "producer": "llm",
+    "cards": [
+      "lp-unbounded"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 199,
+      "prompt_tokens": 124,
+      "total_tokens": 323,
+      "prompt_tokens_details": {
+        "cached_tokens": 123
+      }
+    },
+    "max_tokens": 1200,
+    "temperature": 0,
+    "seconds": 4.235
+  },
+  {
+    "id": "K04",
+    "question": "约束条件意味着什么",
+    "condition": "full",
+    "budget": 600,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "约束条件在运筹学模型中指的是对决策变量取值的限制。这些限制确保了模型的解决方案符合实际问题的限制条件。具体来说，在线性规划模型中，约束条件是描述决策变量必须满足的线性等式或不等式。\n\n例如，如果我们要解决一个生产计划问题，决策变量可能是生产某种产品的数量。约束条件可能包括原材料的限制、生产设备的限制、市场需求的限制等。这些约束条件可以表示为线性不等式或等式，例如：\n\n\\[ a_1x_1 + a_2x_2 + \\cdots + a_nx_n \\leq b \\]\n\n其中 \\(x_1, x_2, \\ldots, x_n\\) 是决策变量，\\(a_1, a_2, \\ldots, a_n\\) 是系数，\\(b\\) 是资源的上限。单位通常与决策变量的含义相关，例如，如果 \\(x_1\\) 表示某种产品的生产数量，则单位可能是“件”或“吨”。\n\n在非线性规划中，约束条件同样限制决策变量的取值，但可以是非线性的。KKT 条件是用于非线性规划问题的必要条件，用于判断一个点是否可能是局部最优解。\n\n约束条件的定义和处理对于确保模型的可行性和有效性至关重要。在建模过程中，需要仔细考虑所有可能的限制条件，以确保模型能够准确反映实际问题。",
+    "producer": "llm",
+    "cards": [
+      "lp-model",
+      "lp-unbounded",
+      "nlp-kkt"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 309,
+      "prompt_tokens": 291,
+      "total_tokens": 600,
+      "prompt_tokens_details": {
+        "cached_tokens": 217
+      }
+    },
+    "max_tokens": 600,
+    "temperature": 0,
+    "seconds": 6.493
+  },
+  {
+    "id": "K06",
+    "question": "满足约束就是最优吗",
+    "condition": "full",
+    "budget": 600,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "满足约束条件并不意味着就是最优解。最优解必须在满足所有约束条件的同时，还要在整个可行域中使目标函数达到最佳值。可行解只是满足所有约束条件的解，而最优解是这些可行解中的最佳者。\n\n具体来说，最优解需要满足以下条件：\n1. 满足所有约束条件。\n2. 在满足约束条件的所有可行解中，目标函数值达到最大（或最小）。\n\n例如，在线性规划中，可行解是指满足所有约束条件的解，而最优解是在可行解中使目标函数达到最大（或最小）的解。\n\n参考资料：\n- 可行解与最优解：可行解满足全部约束和变量域要求。可行域是所有可行解的集合。最优解还必须在整个可行域中使目标达到最佳值。可行不等于最优。（来源：MIT OpenCourseWare (2013)）\n- 无界与不可行：不可行表示没有任何点同时满足全部约束。目标无界表示存在可行点，并且目标可沿改善方向无限改进。可行域无界不意味着目标无界。例如最小化 x 且 x≥0 时，最优值为 0。（来源：项目课程说明）",
+    "producer": "llm",
+    "cards": [
+      "lp-feasible",
+      "lp-unbounded"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 261,
+      "prompt_tokens": 186,
+      "total_tokens": 447,
+      "prompt_tokens_details": {
+        "cached_tokens": 177
+      }
+    },
+    "max_tokens": 600,
+    "temperature": 0,
+    "seconds": 5.493
+  },
+  {
+    "id": "K07",
+    "question": "不可行与无界是否相同",
+    "condition": "full",
+    "budget": 600,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "不可行与无界在线性规划中是不同的概念。\n\n- **不可行**：指的是在给定的约束条件下，没有任何可行解能够同时满足所有的约束条件。换句话说，可行域为空。\n\n- **无界**：指的是目标函数可以在可行域内无限地改善（对于最大化问题）或恶化（对于最小化问题）。即使可行域本身是有限的，只要目标函数可以无限地改善或恶化，就称为无界。\n\n根据课程资料【资料lp-unbounded】，无界与不可行的具体区别如下：\n\n- **不可行**：没有任何点同时满足全部约束。\n- **无界**：存在可行点，并且目标可沿改善方向无限改进。\n\n例如，最小化 \\(x\\) 且 \\(x \\geq 0\\) 时，最优值为 0，这说明目标无界，但可行域是无界的（因为 \\(x\\) 可以取任意大的正值）。",
+    "producer": "llm",
+    "cards": [
+      "lp-unbounded"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 199,
+      "prompt_tokens": 124,
+      "total_tokens": 323,
+      "prompt_tokens_details": {
+        "cached_tokens": 123
+      }
+    },
+    "max_tokens": 600,
+    "temperature": 0,
+    "seconds": 3.237
+  },
+  {
+    "id": "K04",
+    "question": "约束条件意味着什么",
+    "condition": "full",
+    "budget": 1200,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "约束条件在运筹学模型中指的是对决策变量取值的限制。这些限制确保了模型的解决方案符合实际问题的约束条件。在具体的线性规划模型中，约束条件通常表现为线性等式或不等式，它们限制了决策变量的取值范围。\n\n例如，在资源约束中，可能会有如下形式的约束条件：\n\\[ a_1x_1 + a_2x_2 + \\cdots + a_nx_n \\leq b \\]\n其中 \\(x_1, x_2, \\ldots, x_n\\) 是决策变量，\\(a_1, a_2, \\ldots, a_n\\) 是系数，\\(b\\) 是资源的上限。这个不等式表示资源的总消耗不能超过资源的上限。\n\n在定义变量及单位时，例如：\n- \\(x_1\\) 表示生产产品A的数量，单位为件。\n- \\(x_2\\) 表示生产产品B的数量，单位为件。\n- \\(b\\) 表示资源总量，单位为单位资源。\n\n这些约束条件确保了模型的解决方案在实际问题中是可行的。如果没有任何点同时满足所有约束条件，则该问题被认为是不可行的。如果存在可行点，并且目标函数可以沿改善方向无限改进，则该问题被认为是目标无界。",
+    "producer": "llm",
+    "cards": [
+      "lp-model",
+      "lp-unbounded",
+      "nlp-kkt"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 283,
+      "prompt_tokens": 291,
+      "total_tokens": 574,
+      "prompt_tokens_details": {
+        "cached_tokens": 290
+      }
+    },
+    "max_tokens": 1200,
+    "temperature": 0,
+    "seconds": 4.437
+  },
+  {
+    "id": "K06",
+    "question": "满足约束就是最优吗",
+    "condition": "full",
+    "budget": 1200,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "满足约束条件并不意味着就是最优解。最优解必须在满足所有约束条件的同时，还要在整个可行域中使目标函数达到最佳值。可行解只是满足所有约束条件和变量域要求的解，而最优解是这些可行解中目标函数值最好的一个。\n\n具体来说，可行解满足所有约束条件，但最优解还需要在这些可行解中找到目标函数值最大的（对于最大化问题）或最小的（对于最小化问题）解。可行不等于最优，因为可能存在多个可行解，而最优解是这些可行解中的最佳者。\n\n例如，考虑一个线性规划问题，目标是最小化 \\(x\\)，且 \\(x \\geq 0\\)。所有 \\(x \\geq 0\\) 的解都是可行解，但最优解是 \\(x = 0\\)，因为这是目标函数值最小的可行解。\n\n因此，满足约束条件只是成为最优解的必要条件，而非充分条件。最优解还需要在满足约束条件的基础上进一步优化目标函数。",
+    "producer": "llm",
+    "cards": [
+      "lp-feasible",
+      "lp-unbounded"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 215,
+      "prompt_tokens": 186,
+      "total_tokens": 401,
+      "prompt_tokens_details": {
+        "cached_tokens": 185
+      }
+    },
+    "max_tokens": 1200,
+    "temperature": 0,
+    "seconds": 3.468
+  },
+  {
+    "id": "K07",
+    "question": "不可行与无界是否相同",
+    "condition": "full",
+    "budget": 1200,
+    "seed": 11,
+    "correction": "lp-unbounded source changed from unsupported MIT association to project course note; every context containing that card re-evaluated",
+    "knowledge_sha256": "41ce15c2465692b176b53650f7d4f454ae288cc7b053c8a7794c7878292d7511",
+    "answer": "不可行与无界在线性规划中是不同的概念。\n\n- **不可行**：指的是在给定的约束条件下，没有任何可行解能够同时满足所有的约束条件。换句话说，可行域为空。\n\n- **无界**：指的是目标函数可以在可行域内无限地改善（对于最大化问题）或恶化（对于最小化问题）。即使可行域本身是有限的，只要目标函数可以无限地改善或恶化，就称为无界。\n\n根据课程资料【资料lp-unbounded】，无界与不可行的具体区别如下：\n\n- **不可行**：没有任何点同时满足全部约束。\n- **无界**：存在可行点，并且目标可沿改善方向无限改进。\n\n例如，最小化 \\(x\\) 且 \\(x \\geq 0\\) 时，最优值为 0，这说明目标无界，但可行域是无界的（因为 \\(x\\) 可以取任意大的正值）。",
+    "producer": "llm",
+    "cards": [
+      "lp-unbounded"
+    ],
+    "ok": true,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 199,
+      "prompt_tokens": 124,
+      "total_tokens": 323,
+      "prompt_tokens_details": {
+        "cached_tokens": 123
+      }
+    },
+    "max_tokens": 1200,
+    "temperature": 0,
+    "seconds": 3.306
+  }
+]

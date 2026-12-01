@@ -1,0 +1,842 @@
+[
+  {
+    "prior": "M/M/1到达率1人/分钟，服务率2人/分钟，求平均逗留时间W",
+    "answer": "我算得1 分钟",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/分钟，服务率2人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得1/2 分钟",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/2 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/2",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/小时，服务率2人/小时，求平均逗留时间W",
+    "answer": "我算得1 小时",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/小时，服务率2人/小时，求纯排队等待时间Wq",
+    "answer": "我算得1/2 小时",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/2 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/2",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/分钟，服务率3人/分钟，求平均逗留时间W",
+    "answer": "我算得1/2 分钟",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/分钟，服务率3人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得1/6 分钟",
+    "expected": "1/6",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/6 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/6",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/小时，服务率3人/小时，求平均逗留时间W",
+    "answer": "我算得1/2 小时",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/小时，服务率3人/小时，求纯排队等待时间Wq",
+    "answer": "我算得1/6 小时",
+    "expected": "1/6",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/6 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/6",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/分钟，服务率5人/分钟，求平均逗留时间W",
+    "answer": "我算得1/4 分钟",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/分钟，服务率5人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得1/20 分钟",
+    "expected": "1/20",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/20 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/20",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/小时，服务率5人/小时，求平均逗留时间W",
+    "answer": "我算得1/4 小时",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率1人/小时，服务率5人/小时，求纯排队等待时间Wq",
+    "answer": "我算得1/20 小时",
+    "expected": "1/20",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/20 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/20",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/分钟，服务率3人/分钟，求平均逗留时间W",
+    "answer": "我算得1 分钟",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/分钟，服务率3人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得2/3 分钟",
+    "expected": "2/3",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=2/3 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "2/3",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/小时，服务率3人/小时，求平均逗留时间W",
+    "answer": "我算得1 小时",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/小时，服务率3人/小时，求纯排队等待时间Wq",
+    "answer": "我算得2/3 小时",
+    "expected": "2/3",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=2/3 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "2/3",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/分钟，服务率4人/分钟，求平均逗留时间W",
+    "answer": "我算得1/2 分钟",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/分钟，服务率4人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得1/4 分钟",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/4 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/4",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/小时，服务率4人/小时，求平均逗留时间W",
+    "answer": "我算得1/2 小时",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/小时，服务率4人/小时，求纯排队等待时间Wq",
+    "answer": "我算得1/4 小时",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/4 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/4",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/分钟，服务率6人/分钟，求平均逗留时间W",
+    "answer": "我算得1/4 分钟",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/分钟，服务率6人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得1/12 分钟",
+    "expected": "1/12",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/12 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/12",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/小时，服务率6人/小时，求平均逗留时间W",
+    "answer": "我算得1/4 小时",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率2人/小时，服务率6人/小时，求纯排队等待时间Wq",
+    "answer": "我算得1/12 小时",
+    "expected": "1/12",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/12 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/12",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/分钟，服务率4人/分钟，求平均逗留时间W",
+    "answer": "我算得1 分钟",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/分钟，服务率4人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得3/4 分钟",
+    "expected": "3/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=3/4 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "3/4",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/小时，服务率4人/小时，求平均逗留时间W",
+    "answer": "我算得1 小时",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/小时，服务率4人/小时，求纯排队等待时间Wq",
+    "answer": "我算得3/4 小时",
+    "expected": "3/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=3/4 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "3/4",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/分钟，服务率5人/分钟，求平均逗留时间W",
+    "answer": "我算得1/2 分钟",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/分钟，服务率5人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得3/10 分钟",
+    "expected": "3/10",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=3/10 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "3/10",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/小时，服务率5人/小时，求平均逗留时间W",
+    "answer": "我算得1/2 小时",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/小时，服务率5人/小时，求纯排队等待时间Wq",
+    "answer": "我算得3/10 小时",
+    "expected": "3/10",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=3/10 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "3/10",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/分钟，服务率7人/分钟，求平均逗留时间W",
+    "answer": "我算得1/4 分钟",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/分钟，服务率7人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得3/28 分钟",
+    "expected": "3/28",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=3/28 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "3/28",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/小时，服务率7人/小时，求平均逗留时间W",
+    "answer": "我算得1/4 小时",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率3人/小时，服务率7人/小时，求纯排队等待时间Wq",
+    "answer": "我算得3/28 小时",
+    "expected": "3/28",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=3/28 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "3/28",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/分钟，服务率5人/分钟，求平均逗留时间W",
+    "answer": "我算得1 分钟",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/分钟，服务率5人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得4/5 分钟",
+    "expected": "4/5",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=4/5 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "4/5",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/小时，服务率5人/小时，求平均逗留时间W",
+    "answer": "我算得1 小时",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/小时，服务率5人/小时，求纯排队等待时间Wq",
+    "answer": "我算得4/5 小时",
+    "expected": "4/5",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=4/5 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "4/5",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/分钟，服务率6人/分钟，求平均逗留时间W",
+    "answer": "我算得1/2 分钟",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/分钟，服务率6人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得1/3 分钟",
+    "expected": "1/3",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/3 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/3",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/小时，服务率6人/小时，求平均逗留时间W",
+    "answer": "我算得1/2 小时",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/小时，服务率6人/小时，求纯排队等待时间Wq",
+    "answer": "我算得1/3 小时",
+    "expected": "1/3",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/3 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/3",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/分钟，服务率8人/分钟，求平均逗留时间W",
+    "answer": "我算得1/4 分钟",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/分钟，服务率8人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得1/8 分钟",
+    "expected": "1/8",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/8 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/8",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/小时，服务率8人/小时，求平均逗留时间W",
+    "answer": "我算得1/4 小时",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率4人/小时，服务率8人/小时，求纯排队等待时间Wq",
+    "answer": "我算得1/8 小时",
+    "expected": "1/8",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=1/8 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "1/8",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/分钟，服务率6人/分钟，求平均逗留时间W",
+    "answer": "我算得1 分钟",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/分钟，服务率6人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得5/6 分钟",
+    "expected": "5/6",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=5/6 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "5/6",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/小时，服务率6人/小时，求平均逗留时间W",
+    "answer": "我算得1 小时",
+    "expected": "1",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/小时，服务率6人/小时，求纯排队等待时间Wq",
+    "answer": "我算得5/6 小时",
+    "expected": "5/6",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=5/6 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "5/6",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/分钟，服务率7人/分钟，求平均逗留时间W",
+    "answer": "我算得1/2 分钟",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/分钟，服务率7人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得5/14 分钟",
+    "expected": "5/14",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=5/14 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "5/14",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/小时，服务率7人/小时，求平均逗留时间W",
+    "answer": "我算得1/2 小时",
+    "expected": "1/2",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/2 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/2",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/小时，服务率7人/小时，求纯排队等待时间Wq",
+    "answer": "我算得5/14 小时",
+    "expected": "5/14",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=5/14 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "5/14",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/分钟，服务率9人/分钟，求平均逗留时间W",
+    "answer": "我算得1/4 分钟",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/分钟，服务率9人/分钟，求纯排队等待时间Wq",
+    "answer": "我算得5/36 分钟",
+    "expected": "5/36",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=5/36 分钟。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "5/36",
+      "unit": "分钟"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/小时，服务率9人/小时，求平均逗留时间W",
+    "answer": "我算得1/4 小时",
+    "expected": "1/4",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 W=1/4 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "w",
+      "expected": "1/4",
+      "unit": "小时"
+    },
+    "passed": true
+  },
+  {
+    "prior": "M/M/1到达率5人/小时，服务率9人/小时，求纯排队等待时间Wq",
+    "answer": "我算得5/36 小时",
+    "expected": "5/36",
+    "result": {
+      "status": "verified",
+      "answer": "数值与原题计算一致。 WQ=5/36 小时。这只检查提交数值，不能推断实际思维过程。",
+      "correct": true,
+      "metric": "wq",
+      "expected": "5/36",
+      "unit": "小时"
+    },
+    "passed": true
+  }
+]

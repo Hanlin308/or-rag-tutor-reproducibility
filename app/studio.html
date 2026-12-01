@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>运筹学智能导学系统</title>
+  <link rel="stylesheet" href="/studio.css">
+  <link rel="stylesheet" href="/vendor/katex/katex.min.css">
+  <script defer src="/vendor/katex/katex.min.js"></script>
+  <script defer src="/vendor/katex/contrib/auto-render.min.js"></script>
+  <script defer src="/studio.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">OR</span>
+        <div>
+          <h1>运筹学智能导学系统</h1>
+          <p class="subtitle">基于检索增强生成与确定性核验的导学原型 · Operations Research Tutoring</p>
+        </div>
+      </div>
+      <div class="status">
+        <button id="reading-mode" type="button" aria-pressed="false">专注阅读</button>
+        <span class="dot" id="dot"></span>
+        <span id="health">正在连接本地服务…</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="panel">
+        <p class="eyebrow">课程知识库</p>
+        <h2 class="panel-title">七模块知识卡</h2>
+        <div id="chapters" class="chapters"></div>
+        <div id="cards" class="cards"></div>
+      </div>
+    </aside>
+
+    <main class="study">
+      <div class="panel dialogue">
+        <p class="eyebrow">导学对话</p>
+        <h2 class="panel-title">概念讲解 · 数值求解 · 答案核验 · 变式练习</h2>
+        <div id="thread" class="thread" aria-live="polite">
+          <p class="hint">问一个概念，或直接给一道题。系统提供课程知识卡、生成解释及支持题型的数值核验；请结合原题条件与单位检查结果。</p>
+        </div>
+        <form id="ask-form" class="ask">
+          <textarea id="question" maxlength="800" required rows="3"
+            placeholder="例如：排队等待时间和系统逗留时间有什么区别？&#10;或：最大化 3x+2y，约束 x+y≤4、x≤2、y≤3，x,y≥0，求最优解"></textarea>
+          <div class="controls">
+            <div class="modes" role="radiogroup" aria-label="反馈方式">
+              <button type="button" class="mode active" data-mode="explain">讲解</button>
+              <button type="button" class="mode" data-mode="hint">给提示</button>
+              <button type="button" class="mode" data-mode="review">归纳复习</button>
+            </div>
+            <button class="send" id="ask" type="submit">提问</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

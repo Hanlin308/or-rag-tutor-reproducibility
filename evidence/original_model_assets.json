@@ -1,0 +1,29 @@
+{
+  "assets": [
+    {
+      "path": "qwen2.5-7b-instruct-q4_k_m.gguf",
+      "bytes": 4683073536,
+      "sha256": "1875fb29e8c91c86615c00e92d8b4114e56bc24359adb5a8db8b36452fae4a49",
+      "origin": "Existing local asset. Filename identity recorded; upstream revision not independently established by filename."
+    },
+    {
+      "path": "llama-server.exe",
+      "bytes": 9728,
+      "sha256": "38c5affb81c9a8f88f5538c7d11bc445e13bc46a2c6eda05694b8b31a8d45995",
+      "origin": "Existing local asset. Filename identity recorded; upstream revision not independently established by filename."
+    },
+    {
+      "path": "model.onnx",
+      "bytes": 470268510,
+      "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665",
+      "origin": "Existing local asset. Filename identity recorded; upstream revision not independently established by filename."
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 17082730,
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "origin": "Existing local asset. Filename identity recorded; upstream revision not independently established by filename."
+    }
+  ],
+  "llama_version_output": ""
+}

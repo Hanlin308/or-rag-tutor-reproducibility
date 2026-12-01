@@ -1,0 +1,63 @@
+{
+  "rows": 240,
+  "successful_requests": 240,
+  "concept_outputs": 192,
+  "numeric_outputs": 48,
+  "full_deterministic_outputs": 16,
+  "retrieval": {
+    "legacy": [
+      25,
+      25
+    ],
+    "base": [
+      29,
+      30
+    ],
+    "expanded_no_mmr": [
+      31,
+      32
+    ],
+    "no_expansion_mmr": [
+      29,
+      30
+    ],
+    "expanded_mmr": [
+      31,
+      32
+    ]
+  },
+  "queue_regressions": 60,
+  "other_regressions": 47,
+  "timing": {
+    "direct_600": {
+      "n": 40,
+      "median_seconds": 5.000500000000001,
+      "length_stops": 1
+    },
+    "direct_1200": {
+      "n": 40,
+      "median_seconds": 5.1575,
+      "length_stops": 0
+    },
+    "rag_only_600": {
+      "n": 40,
+      "median_seconds": 4.504,
+      "length_stops": 1
+    },
+    "rag_only_1200": {
+      "n": 40,
+      "median_seconds": 4.5504999999999995,
+      "length_stops": 0
+    },
+    "full_600": {
+      "n": 40,
+      "median_seconds": 4.739,
+      "length_stops": 1
+    },
+    "full_1200": {
+      "n": 40,
+      "median_seconds": 4.3205,
+      "length_stops": 1
+    }
+  }
+}
