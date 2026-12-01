@@ -29,8 +29,8 @@ python run.py
 python scripts/verify_archive.py
 python tests/test_system.py
 python tests/check_numeric_archive.py
-# 以下会调用本地模型并重新写入工作目录中的运行记录，建议在单独副本中执行：
-python tests/run_evaluation.py
+# 以下会调用本地模型，按冻结的单种子协议重放，输出另存于runtime且不覆盖历史档案：
+python scripts/replay_frozen.py
 ```
 例题：`M/M/1，λ=3人/分钟，μ=5人/分钟，求平均排队等待时间Wq`，结果为3/10分钟；随后提交`我算得18秒`。LP例题：`最大化4x+y，约束x+y≤3、x≤2、y≤2，x,y≥0，求最优解`，最优点(2,1)、值9。
 
@@ -42,3 +42,11 @@ python tests/run_evaluation.py
 模型来源：[Qwen](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF)、[E5 ONNX](https://huggingface.co/Xenova/multilingual-e5-small)、[llama.cpp](https://github.com/ggml-org/llama.cpp)。模型遵循各上游许可；KaTeX的MIT许可保留。当前未为作者代码擅自指定再许可条款。
 
 本仓库不包含作者个人资料、教师评审报告、论文原件、密码或访问令牌。公开仓库不是Zenodo归档，本发布不声称已有归档DOI。
+
+## 实际界面
+
+![标准布局](docs/interface_lp_overview.jpg)
+
+![原题候选解核验](docs/interface_lp_followup.jpg)
+
+截图来自实际运行，展示功能而非学习效果；关联卡仍可能包含非必要材料。
